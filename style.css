@@ -1,0 +1,168 @@
+*{
+  font-family: 'Arimo', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  background-color: #2f3c55;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.pricing-table {
+  background-color: white;
+  padding: 30px;
+  border: 12px solid #2f3c55;
+  box-sizing: border-box;
+  max-width: 960px;
+  width: 100%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  color: #333;
+}
+
+th, td {
+  border: 1px solid #fafafa;
+  padding: 15px 10px;
+}
+
+.standard, .ultimate, .premium {
+  background-color: #fafafa;
+}
+
+thead th {
+  border-bottom: none;
+}
+
+.plan-title {
+  background-color: #fafafa;
+  color: #333;
+  text-transform: uppercase;
+}
+
+th{
+  padding: 0;
+}
+
+.plan-title p {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.plan-title h2 {
+  margin: 5px 0 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.standard h3 {
+  background-color: #89c331;
+  color: #fff;
+  margin: 0;
+  padding: 15px 0;
+}
+
+.ultimate h3 {
+  background-color: #f04a56;
+  color: #fff;
+  margin: 0;
+  padding: 15px 0;
+}
+
+.premium h3 {
+  background-color: #20807c;
+  color: #fff;
+  margin: 0;
+  padding: 15px 0;
+}
+
+.price {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 10px 0 0;
+}
+
+.price span {
+  font-size: 20px;
+}
+
+.per {
+  font-size: 13px;
+  margin-top: -5px;
+  color: #555;
+}
+
+tbody td:first-child {
+  text-align: left;
+  font-weight: 600;
+  padding-left: 25px;
+  color: #555;
+}
+
+tbody td i {
+  margin-right: 8px;
+  color: #777;
+}
+
+tbody td {
+  background-color: #f7f7f7;
+  font-size: 14px;
+}
+
+tbody tr:nth-child(even) td {
+  background-color: #ececec;
+}
+
+.buttons td {
+  border: none;
+  padding-top: 20px;
+  background-color: #fff;
+}
+
+button {
+  padding: 10px 35px;
+  font-size: 14px;
+  font-weight: 700;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button.contact {
+  background-color: #484848;
+  border-bottom: 5px solid #404040;
+  color: #fff;
+}
+
+button.buy.green {
+  background-color: #89c331;
+  border-bottom: 5px solid #79b027;
+  color: #fff;
+}
+
+button.buy.red {
+  background-color: #f04a56;
+  border-bottom: 5px solid #df3a46;
+  color: #fff;
+}
+
+button.buy.teal {
+  background-color: #20807c;
+  border-bottom: 5px solid #16736f;
+  color: #fff;
+}
+
+button:hover {
+  opacity: 0.85;
+  transform: scale(1.03);
+}
